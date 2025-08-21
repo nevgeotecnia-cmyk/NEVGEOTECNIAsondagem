@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEV Geotecnia - Soluções em Engenharia Geotécnica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #d7ccc8 0%, #a1887f 50%, #5d4037 100%);
+        }
+        
+        .wave-divider {
+            position: relative;
+            height: 60px;
+            overflow: hidden;
+        }
+        
+        .wave-divider svg {
+            height: 100%;
+            width: 100%;
+        }
+        
+        .wave-divider .shape-fill {
+            fill: #5d4037;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(93, 64, 55, 0.2);
+        }
+        
+        .logo-text {
+            color: #5d4037;
+        }
+        
+        .logo-subtext {
+            color: #5d4037;
+        }
+    </style>
+</head>
+<body class="bg-[#f5f5f5]">
+    <!-- Header -->
+    <header class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <div class="flex mr-2">
+                    <div class="w-12 h-12 flex flex-col justify-between">
+                        <div class="h-3 w-full rounded-sm bg-[#d7ccc8]"></div>
+                        <div class="h-3 w-full rounded-sm bg-[#a1887f]"></div>
+                        <div class="h-3 w-full rounded-sm bg-[#5d4037]"></div>
+                    </div>
+                </div>
+                <div>
+                    <h1 class="logo-text text-2xl font-bold uppercase">NEV</h1>
+                    <p class="logo-subtext text-xs uppercase tracking-wider">GEOTECNIA</p>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+            
+            <!-- Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="hover:text-[#d7ccc8] transition duration-300 font-semibold">Início</a>
+                <a href="#servicos" class="hover:text-[#d7ccc8] transition duration-300 font-semibold">Serviços</a>
+                <a href="#sobre" class="hover:text-[#d7ccc8] transition duration-300 font-semibold">Sobre</a>
+                <a href="#contato" class="hover:text-[#d7ccc8] transition duration-300 font-semibold">Contato</a>
+            </nav>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden gradient-bg px-4 pb-4">
+            <div class="flex flex-col space-y-3">
+                <a href="#inicio" class="text-white hover:text-[#d7ccc8] transition duration-300 font-semibold">Início</a>
+                <a href="#servicos" class="text-white hover:text-[#d7ccc8] transition duration-300 font-semibold">Serviços</a>
+                <a href="#sobre" class="text-white hover:text-[#d7ccc8] transition duration-300 font-semibold">Sobre</a>
+                <a href="#contato" class="text-white hover:text-[#d7ccc8] transition duration-300 font-semibold">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative overflow-hidden">
+        <div class="gradient-bg h-96 flex items-center">
+            <div class="container mx-auto px-4 text-center md:text-left">
+                <div class="max-w-2xl mx-auto md:mx-0">
+                    <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Soluções em Engenharia Geotécnica</h1>
+                    <p class="text-xl text-white mb-8">Profissionalismo, qualidade e confiança em cada projeto</p>
+                    <a href="#contato" class="bg-[#5d4037] hover:bg-[#3e2723] text-white font-bold py-3 px-6 rounded-lg transition duration-300 inline-flex items-center">
+                        <i class="fas fa-phone-alt mr-2"></i> Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-[#5d4037] mb-4">Nossos Serviços</h2>
+                <div class="w-20 h-1 bg-[#a1887f] mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-hard-hat text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Sondagem SPT</h3>
+                        <p class="text-gray-600">Ensaios de sondagem à percussão com amostragem padrão para determinação da resistência do solo e identificação de camadas geológicas.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-water text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Poços de Monitoramento</h3>
+                        <p class="text-gray-600">Instalação de poços de monitoramento para avaliação de níveis d'água subterrâneos e coleta de amostras para análise de qualidade.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-flask text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Ensaios de Solo</h3>
+                        <p class="text-gray-600">Análises laboratoriais completas para caracterização geotécnica dos solos, incluindo granulometria, limites de consistência e compactação.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-tint text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Teste de Percolação</h3>
+                        <p class="text-gray-600">Determinação da capacidade de infiltração do solo para projetos de sistemas de absorção de efluentes e drenagem.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-road text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Ensaio de CBR</h3>
+                        <p class="text-gray-600">Avaliação da capacidade de suporte de solos e materiais granulares para pavimentação, conforme normas técnicas.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-ruler-combined text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Limite de Liquidez e Plasticidade</h3>
+                        <p class="text-gray-600">Determinação dos limites de consistência dos solos finos para classificação e previsão de comportamento geotécnico.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 7 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-weight-hanging text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Ensaios de Compactação</h3>
+                        <p class="text-gray-600">Determinação da densidade máxima e umidade ótima de solos e materiais granulares através do método do frasco de areia.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 8 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-building text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Resistência de Concreto</h3>
+                        <p class="text-gray-600">Ensaios de compressão simples em corpos de prova cilíndricos para controle tecnológico de estruturas de concreto.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 9 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-map-marked-alt text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Serviços de Topografia</h3>
+                        <p class="text-gray-600">Levantamentos topográficos planialtimétricos para projetos de engenharia, regularização fundiária e monitoramento de obras.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 10 -->
+                <div class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+                    <div class="h-2 bg-gradient-to-r from-[#d7ccc8] via-[#a1887f] to-[#5d4037]"></div>
+                    <div class="p-6">
+                        <div class="text-[#5d4037] mb-4">
+                            <i class="fas fa-chess-rook text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-3">Micro Estacas</h3>
+                        <p class="text-gray-600">Instalação de microestacas para reforço de fundações, contenção de taludes e estabilização de estruturas em solos problemáticos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-16 bg-[#f5f5f5]">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://images.unsplash.com/photo-1581093196278-c5f7dd49a1e3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                         alt="NEV Geotecnia" 
+                         class="rounded-lg shadow-lg w-full h-auto">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-[#5d4037] mb-4">Sobre a NEV Geotecnia</h2>
+                    <div class="w-20 h-1 bg-[#a1887f] mb-6"></div>
+                    <p class="text-gray-700 mb-4">
+                        A NEV Geotecnia é especializada em soluções de engenharia geotécnica, oferecendo serviços técnicos de alta qualidade para construção civil, infraestrutura e meio ambiente.
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        Nossa equipe é composta por profissionais qualificados e experientes, comprometidos com a excelência técnica e a satisfação dos clientes. Utilizamos equipamentos modernos e seguimos rigorosamente as normas técnicas brasileiras e internacionais.
+                    </p>
+                    <p class="text-gray-700 mb-6">
+                        Atuamos com ética, transparência e responsabilidade, garantindo resultados confiáveis para a tomada de decisões em projetos de engenharia.
+                    </p>
+                    <div class="bg-[#5d4037] text-white p-4 rounded-lg">
+                        <h3 class="font-bold mb-2">Horário de Funcionamento:</h3>
+                        <p class="mb-1"><i class="fas fa-clock mr-2"></i> Segunda a Sexta: 08:00 - 18:00</p>
+                        <p><i class="fas fa-clock mr-2"></i> Sábado: 08:00 - 12:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-[#5d4037] mb-4">Entre em Contato</h2>
+                <div class="w-20 h-1 bg-[#a1887f] mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <div class="bg-[#f5f5f5] p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-4">Informações de Contato</h3>
+                        
+                        <div class="flex items-start mb-4">
+                            <div class="text-[#5d4037] mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Endereço</h4>
+                                <p class="text-gray-600">R. Carlos Rueckl, 681 - 25 de Julho</p>
+                                <p class="text-gray-600">São Bento do Sul - SC, 89291-105</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start mb-4">
+                            <div class="text-[#5d4037] mr-4 mt-1">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Telefone/WhatsApp</h4>
+                                <p class="text-gray-600">(47) 98867-0043</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start mb-4">
+                            <div class="text-[#5d4037] mr-4 mt-1">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">E-mail</h4>
+                                <p class="text-gray-600">nevgeotecnia@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <a href="https://wa.me/5547988670043" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 inline-flex items-center">
+                                <i class="fab fa-whatsapp mr-2 text-xl"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-[#f5f5f5] p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-[#5d4037] mb-4">Envie uma Mensagem</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-1">Nome</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#a1887f] focus:border-transparent" required>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-1">E-mail</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#a1887f] focus:border-transparent" required>
+                            </div>
+                            
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-1">Telefone</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#a1887f] focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-1">Mensagem</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#a1887f] focus:border-transparent" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="bg-[#5d4037] hover:bg-[#3e2723] text-white font-bold py-3 px-6 rounded-lg transition duration-300 w-full">
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3570.129144107102!2d-49.37038892437313!3d-26.47429147670893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ddb9e8d8c6f3a9%3A0x8d2a4d3a3d3a3d3a!2sR.%20Carlos%20Rueckl%2C%20681%20-%2025%20de%20Julho%2C%20S%C3%A3o%20Bento%20do%20Sul%20-%20SC%2C%2089291-105!5e0!3m2!1spt-BR!2sbr!4v1681234567890" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#5d4037] text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <div class="flex mr-2">
+                            <div class="w-10 h-10 flex flex-col justify-between">
+                                <div class="h-2 w-full rounded-sm bg-[#d7ccc8]"></div>
+                                <div class="h-2 w-full rounded-sm bg-[#a1887f]"></div>
+                                <div class="h-2 w-full rounded-sm bg-white"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <h1 class="text-xl font-bold uppercase">NEV</h1>
+                            <p class="text-xs uppercase tracking-wider">GEOTECNIA</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-6 md:mb-0 text-center md:text-left">
+                    <h3 class="font-bold mb-2">Links Rápidos</h3>
+                    <div class="flex flex-col space-y-1">
+                        <a href="#inicio" class="hover:text-[#d7ccc8] transition duration-300">Início</a>
+                        <a href="#servicos" class="hover:text-[#d7ccc8] transition duration-300">Serviços</a>
+                        <a href="#sobre" class="hover:text-[#d7ccc8] transition duration-300">Sobre</a>
+                        <a href="#contato" class="hover:text-[#d7ccc8] transition duration-300">Contato</a>
+                    </div>
+                </div>
+                
+                <div class="text-center md:text-left">
+                    <h3 class="font-bold mb-2">Redes Sociais</h3>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="text-white hover:text-[#d7ccc8] transition duration-300 text-xl">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-[#d7ccc8] transition duration-300 text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-[#d7ccc8] transition duration-300 text-xl">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-[#a1887f] mt-8 pt-6 text-center text-sm">
+                <p>&copy; 2023 NEV Geotecnia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5547988670043" target="_blank" class="fixed bottom-6 right-6 bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-24 right-6 bg-[#5d4037] text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Close mobile menu if open
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Back to Top Button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Form Submission
+        const contactForm = document.getElementById('contact-form');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send the form data to a server
+            // For this example, we'll just show an alert
+            alert(`Obrigado, ${name}! Sua mensagem foi enviada com sucesso. Entraremos em contato em breve.`);
+            
+            // Reset form
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
